@@ -1,0 +1,26 @@
+body {
+  background-color: #645f5f;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.users {
+  padding: 20px 40px;
+  text-align: center;
+  color: white;
+  background-color: #020101;
+  border-radius: 20px;
+
+  width: 90%;
+  max-width: 400px;
+}
+
+@media (max-width: 600px) {
+  .users {
+    padding: 16px 20px;
+    font-size: 0.9rem;
+  }
+}
